@@ -1,4 +1,4 @@
-# Post-mortem: Project Workflow Mistakes & Remediations
+# Project Workflow Mistakes & Remediations
 
 **Purpose:** document mistakes the team made during development, explain *why* they happened, and list the concrete actions taken (and owners) to make sure they don't happen again. Put this page in the wiki so everyone can refer to the new team norms.
 

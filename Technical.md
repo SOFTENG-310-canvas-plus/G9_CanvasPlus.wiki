@@ -1,6 +1,6 @@
 # Architecture Overview
 - **Monorepo** structure with `frontend/` and `backend/` subprojects.
-- **Frontend**: React, Gridish starter, component-based widgets.
+- **Frontend**: React, Gridish starter, component-based widgets, Vite.
 - **Backend**: Java / Spring Boot (API layer).
 - **Database**: Supabase.
 - **Integrations**:

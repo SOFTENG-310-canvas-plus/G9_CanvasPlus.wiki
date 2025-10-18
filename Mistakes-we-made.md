@@ -66,4 +66,32 @@
 - **Documentation:** Joshua updated PR template.
 - **Communication:** Made an announcment to the team so we all know that we need to follow this convention.
 
+## 4) Multiple issues merged in a single PR
+
+### Why this happened
+
+- Contributors bundled related fixes/features into one PR to save time and avoid multiple reviews.
+- Some issues seemed “small enough” to combine, and there was no explicit rule against it.
+- Reviewers focused on functionality rather than scope boundaries.
+
+### Actions taken
+- Discussion: Team agreed that combining multiple unrelated issues in one PR makes review and rollback difficult.
+
+### Policy:
+- Each PR must address exactly one issue (or clearly state combined context if truly dependent).
+- Reviewers should reject PRs covering unrelated issues.
+- Automation (optional): Future GitHub Action to warn when a PR references multiple issue numbers.
+
+## 5) Unsquashed merge commit repeated
+
+### Why this happened
+- Even after defining squash merge conventions, a contributor accidentally merged with a full commit history due to using the “Create a merge commit” option in the GitHub UI.
+- No repository-level restriction was in place to enforce “Squash and merge” only.
+- Merge was done under time pressure before a deadline, and reviewers missed the detail during approval.
+
+### Actions taken
+- Follow-up discussion in stand-up to reaffirm the importance of consistent history.
+
+### Preventative measures
+- Policy: Reviewers must check the merge strategy before approving.
 ---

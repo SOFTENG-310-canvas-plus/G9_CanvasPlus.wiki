@@ -14,7 +14,7 @@
 ## Contributions
 
 ### Arnav Bhatiani
-* Refactor WidgetGrid and Widget Components for better structure and maintainability. ([Issue #54]({[repo_link](https://github.com/SOFTENG-310-canvas-plus/G9_CanvasPlus)}/issues/54))
+* Refactor WidgetGrid and Widget Components for better structure and maintainability. ([Issue #54](https://github.com/SOFTENG-310-canvas-plus/G9_CanvasPlus/issues/54))
 * Migrate GPT Chatbot backend from Spring Boot to Supabase Edge Functions. ([Issue #63]({[repo_link](https://github.com/SOFTENG-310-canvas-plus/G9_CanvasPlus)}/issues/63))
 * README Update — Add Supabase integration and environment variables. ([Issue #84]({[repo_link](https://github.com/SOFTENG-310-canvas-plus/G9_CanvasPlus)}/issues/84))
 
